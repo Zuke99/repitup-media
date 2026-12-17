@@ -42,7 +42,7 @@ function render() {
       <div class="btns">
         <button class="primary" onclick="saveSlides('${p.id}')">📥 save slides</button>
         <button onclick="copyCap('${p.id}')">📋 copy caption</button>
-        <button class="${done(p.id) ? '' : 'ok'}" style="grid-column:1/-1" onclick="toggleDone('${p.id}')">${done(p.id) ? '↩︎ undo posted' : '✅ mark posted'}</button>
+        <button class="${done(p.id) ? '' : 'ok'}" style="grid-column:1/-1" onclick="toggleDone('${p.id}')">${done(p.id) ? '↩︎ undo' : '✅ scheduled'}</button>
       </div>
       <ol class="steps"><li>tap <b>save slides</b> and <b>copy caption</b></li>
       ${p.sound ? `<li>tap the 🎵 sound link → <b>use this sound</b> (if it fails, open the original post and tap its sound)</li>` : `<li>open tiktok → + and add a trending sound</li>`}
