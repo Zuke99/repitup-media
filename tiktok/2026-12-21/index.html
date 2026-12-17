@@ -17,6 +17,8 @@ main{padding:12px;max-width:560px;margin:auto}
 .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 button{border:0;border-radius:10px;padding:13px 10px;font-size:15px;font-weight:600;background:#2a2d33;color:var(--ink)}
 button.primary{background:var(--acc);color:#000}button.ok{background:var(--ok);color:#000}
+.sound{display:flex;align-items:center;gap:10px;background:#111215;border-radius:8px;padding:10px;margin:0 0 10px;font-size:14px}
+.sound a{color:var(--acc);font-weight:600;text-decoration:none}.sound .alt{color:var(--mute);font-size:12px}
 .steps{color:var(--mute);font-size:13px;margin:10px 0 0;padding-left:18px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#000;padding:10px 16px;border-radius:20px;display:none;font-weight:600}
 </style></head><body>
@@ -24,7 +26,7 @@ button.primary{background:var(--acc);color:#000}button.ok{background:var(--ok);c
 <p>2 posts · <a href="calendar.ics">add reminders to calendar</a> · times shown in your time zone</p></header>
 <main id="list"></main><div class="toast" id="toast"></div>
 <script>
-const POSTS = [{"id": "s01-1A", "when": "2026-12-21T13:50:00-05:00", "caption": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "caption_html": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "slides": ["s01-1A/01.jpg", "s01-1A/02.jpg", "s01-1A/03.jpg", "s01-1A/04.jpg", "s01-1A/05.jpg", "s01-1A/06.jpg", "s01-1A/07.jpg", "s01-1A/08.jpg"]}, {"id": "s01-1B", "when": "2026-12-22T19:55:00-05:00", "caption": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "caption_html": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "slides": ["s01-1B/01.jpg", "s01-1B/02.jpg", "s01-1B/03.jpg", "s01-1B/04.jpg", "s01-1B/05.jpg", "s01-1B/06.jpg", "s01-1B/07.jpg", "s01-1B/08.jpg"]}];
+const POSTS = [{"id": "s01-1A", "when": "2026-12-21T13:50:00-05:00", "caption": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "caption_html": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "sound": {"label": "som original \u00b7 guilherme", "music_id": "7607639986556422933", "url": "https://www.tiktok.com/music/som-original-7607639986556422933", "source_post": "https://www.tiktok.com/@dennis.looksmax/video/7689541619690867999"}, "slides": ["s01-1A/01.jpg", "s01-1A/02.jpg", "s01-1A/03.jpg", "s01-1A/04.jpg", "s01-1A/05.jpg", "s01-1A/06.jpg", "s01-1A/07.jpg", "s01-1A/08.jpg"]}, {"id": "s01-1B", "when": "2026-12-22T19:55:00-05:00", "caption": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "caption_html": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "sound": {"label": "original sound \u00b7 Elite Motivation", "music_id": "7617158339729885966", "url": "https://www.tiktok.com/music/original-sound-7617158339729885966", "source_post": "https://www.tiktok.com/@gymwithlevin/video/7699536758630812961"}, "slides": ["s01-1B/01.jpg", "s01-1B/02.jpg", "s01-1B/03.jpg", "s01-1B/04.jpg", "s01-1B/05.jpg", "s01-1B/06.jpg", "s01-1B/07.jpg", "s01-1B/08.jpg"]}];
 const $ = s => document.querySelector(s);
 const toast = m => { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 1800); };
 const done = id => localStorage.getItem('posted:' + id) === '1';
@@ -35,14 +37,17 @@ function render() {
     return `<section class="card ${done(p.id) ? 'done' : ''}" id="${p.id}">
       <div class="top"><div class="when">${when}</div><div class="id">${p.id} · ${p.slides.length} slides</div></div>
       <div class="thumbs">${p.slides.map(s => `<img loading="lazy" src="${s}">`).join('')}</div>
+      ${p.sound ? `<div class="sound">🎵 <div><a href="${p.sound.url}">${p.sound.label}</a><br><a class="alt" href="${p.sound.source_post}">open original post</a></div></div>` : ''}
       <div class="cap">${p.caption_html}</div>
       <div class="btns">
         <button class="primary" onclick="saveSlides('${p.id}')">📥 save slides</button>
         <button onclick="copyCap('${p.id}')">📋 copy caption</button>
         <button class="${done(p.id) ? '' : 'ok'}" style="grid-column:1/-1" onclick="toggleDone('${p.id}')">${done(p.id) ? '↩︎ undo posted' : '✅ mark posted'}</button>
       </div>
-      <ol class="steps"><li>save slides, then open tiktok → + → photo</li><li>pick the newest ${p.slides.length} photos <b>in order</b></li>
-      <li>paste caption, add a trending sound, post</li></ol></section>`;
+      <ol class="steps"><li>tap <b>save slides</b> and <b>copy caption</b></li>
+      ${p.sound ? `<li>tap the 🎵 sound link → <b>use this sound</b> (if it fails, open the original post and tap its sound)</li>` : `<li>open tiktok → + and add a trending sound</li>`}
+      <li>switch to <b>photo</b>, pick the newest ${p.slides.length} photos <b>in order</b></li>
+      <li>paste caption, post or schedule for the time above</li></ol></section>`;
   }).join('');
   if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
 }
