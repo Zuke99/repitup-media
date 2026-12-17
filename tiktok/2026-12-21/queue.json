@@ -8,6 +8,12 @@
    "music_id": "7607639986556422933",
    "url": "https://www.tiktok.com/music/som-original-7607639986556422933",
    "source_post": "https://www.tiktok.com/@dennis.looksmax/video/7689541619690867999"
+  },
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip",
+   "slot_et": "13:30"
   }
  },
  {
@@ -19,6 +25,12 @@
    "music_id": "7617158339729885966",
    "url": "https://www.tiktok.com/music/original-sound-7617158339729885966",
    "source_post": "https://www.tiktok.com/@gymwithlevin/video/7699536758630812961"
+  },
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen",
+   "slot_et": "20:00"
   }
  }
 ]
