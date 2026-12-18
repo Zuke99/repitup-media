@@ -7,6 +7,8 @@
 header{position:sticky;top:0;background:var(--bg);padding:14px 16px;border-bottom:1px solid #26282d;z-index:2}
 h1{font-size:18px;margin:0}header p{margin:4px 0 0;color:var(--mute);font-size:13px}
 header a{color:var(--acc)}
+.tabs{display:flex;gap:8px;margin-top:10px}.tabs button{flex:1;padding:10px;font-size:14px}
+.tabs button.on{background:var(--acc);color:#000}.empty{color:var(--mute);text-align:center;padding:40px 10px}
 main{padding:12px;max-width:560px;margin:auto}
 .card{background:var(--card);border-radius:14px;padding:14px;margin:0 0 14px}
 .card.done{opacity:.45}.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
@@ -23,15 +25,23 @@ button.primary{background:var(--acc);color:#000}button.ok{background:var(--ok);c
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#000;padding:10px 16px;border-radius:20px;display:none;font-weight:600}
 </style></head><body>
 <header><h1>posting queue · week of 2026-12-14</h1>
-<p>3 posts · <a href="calendar.ics">add reminders to calendar</a> · times shown in your time zone</p></header>
+<p>3 posts · <a href="../">all weeks</a> · <a href="calendar.ics">reminders</a> · times in your time zone</p>
+<div class="tabs"><button id="t-todo" onclick="setTab('todo')"></button><button id="t-done" onclick="setTab('done')"></button></div></header>
 <main id="list"></main><div class="toast" id="toast"></div>
 <script>
 const POSTS = [{"id": "1220-1", "when": "2026-12-20T08:15:00-05:00", "caption": "no prime just progress #gymtok #gymmotivation #discipline #nightgym #fyp", "caption_html": "no prime just progress #gymtok #gymmotivation #discipline #nightgym #fyp", "sound": {"label": "original sound \u00b7 \ud835\udd86\ud835\udd93\ud835\udd86\ud835\udd87\ud835\udd94\ud835\udd91\ud835\udd8e\ud835\udd9d\ud835\udd9d_", "music_id": "7602972654772996877", "url": "https://www.tiktok.com/music/original-sound-7602972654772996877", "source_post": "https://www.tiktok.com/@secretacc_16yo/video/7707165768194018582"}, "tags": {"sub_format": "photo_dump", "hook_variant": "exact_original", "cta_style": "silent_app_screen", "slot_et": "08:00"}, "slides": ["1220-1/01.jpg", "1220-1/02.jpg", "1220-1/03.jpg", "1220-1/04.jpg", "1220-1/05.jpg", "1220-1/06.jpg", "1220-1/07.jpg", "1220-1/08.jpg"]}, {"id": "1220-2", "when": "2026-12-20T13:11:00-05:00", "caption": "save this if ur tryna stay consistent this year #gymtok #gymtips #highschoolgym #gymroutine #fyp", "caption_html": "save this if ur tryna stay consistent this year #gymtok #gymtips #highschoolgym #gymroutine #fyp", "sound": {"label": "original sound \u00b7 soul \u2606", "music_id": "7638479929402837791", "url": "https://www.tiktok.com/music/original-sound-7638479929402837791", "source_post": "https://www.tiktok.com/@_maximalik/video/7696634689464831264"}, "tags": {"sub_format": "tips_listicle", "hook_variant": "rewrite", "cta_style": "text_tip", "slot_et": "13:30"}, "slides": ["1220-2/01.jpg", "1220-2/02.jpg", "1220-2/03.jpg", "1220-2/04.jpg", "1220-2/05.jpg", "1220-2/06.jpg"]}, {"id": "1220-3", "when": "2026-12-20T19:59:00-05:00", "caption": "who tryna lock in with me fr \ud83d\ude2d #gymaccountability #gymtok #gymbuddy #lockin", "caption_html": "who tryna lock in with me fr \ud83d\ude2d #gymaccountability #gymtok #gymbuddy #lockin", "sound": {"label": "original sound \u00b7 \ud83e\udd89", "music_id": "7667418269871016734", "url": "https://www.tiktok.com/music/original-sound-7667418269871016734", "source_post": "https://www.tiktok.com/@marcusunscripted/video/7689977899927047437"}, "tags": {"sub_format": "relatable_meme", "hook_variant": "exact_original", "cta_style": "text_tip", "slot_et": "20:00"}, "slides": ["1220-3/01.jpg", "1220-3/02.jpg", "1220-3/03.jpg", "1220-3/04.jpg"]}];
 const $ = s => document.querySelector(s);
 const toast = m => { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 1800); };
 const done = id => localStorage.getItem('posted:' + id) === '1';
+let tab = 'todo';
+function setTab(t) { tab = t; render(); window.scrollTo(0, 0); }
 function render() {
-  $('#list').innerHTML = POSTS.map(p => {
+  const todo = POSTS.filter(p => !done(p.id)), fin = POSTS.filter(p => done(p.id));
+  $('#t-todo').textContent = `to schedule (${todo.length})`; $('#t-done').textContent = `scheduled (${fin.length})`;
+  $('#t-todo').className = tab === 'todo' ? 'on' : ''; $('#t-done').className = tab === 'done' ? 'on' : '';
+  const list = tab === 'todo' ? todo : fin;
+  if (!list.length) { $('#list').innerHTML = `<div class="empty">${tab === 'todo' ? 'all scheduled for this week ✅' : 'nothing scheduled yet'}</div>`; return; }
+  $('#list').innerHTML = list.map(p => {
     const d = new Date(p.when);
     const when = d.toLocaleString([], {weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
     return `<section class="card ${done(p.id) ? 'done' : ''}" id="${p.id}">
@@ -49,7 +59,7 @@ function render() {
       <li>switch to <b>photo</b>, pick the newest ${p.slides.length} photos <b>in order</b></li>
       <li>paste caption, post or schedule for the time above</li></ol></section>`;
   }).join('');
-  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  if (location.hash) { const id = location.hash.slice(1); if (done(id) && tab === 'todo') { tab = 'done'; return render(); } document.getElementById(id)?.scrollIntoView(); }
 }
 async function saveSlides(id) {
   const p = POSTS.find(x => x.id === id);
@@ -71,6 +81,7 @@ async function copyCap(id) {
   try { await navigator.clipboard.writeText(p.caption); toast('caption copied'); }
   catch { prompt('copy this caption:', p.caption); }
 }
-function toggleDone(id) { localStorage.setItem('posted:' + id, done(id) ? '0' : '1'); render(); }
+function toggleDone(id) { const was = done(id); localStorage.setItem('posted:' + id, was ? '0' : '1');
+  toast(was ? 'moved back to to schedule' : 'moved to scheduled'); history.replaceState(null, '', location.pathname); render(); }
 render();
 </script></body></html>
