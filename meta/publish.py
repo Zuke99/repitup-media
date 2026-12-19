@@ -95,16 +95,32 @@ def check_tokens():
         except Exception as e: print(f"{name}: ERROR {str(e)[:200]}")
 
 def pull_metrics(queue, now):
+    """Every 6h: per-post stats for the last 14 days. IG -> metrics[id] (reach used by the warm-up ramp); FB -> metrics[id]["fb"]."""
     metrics = load(METRICS, {})
     if metrics.get("_last_pull") and now - datetime.fromisoformat(metrics["_last_pull"]) < timedelta(hours=6): return
     for q in queue:
-        ig = q["status"].get("instagram", {})
-        if "id" not in ig or now - datetime.fromisoformat(ig["at"]) > timedelta(days=14): continue
+        ig, fb = q["status"].get("instagram", {}), q["status"].get("facebook", {})
+        first = ig.get("at") or fb.get("at")
+        if not ("id" in ig or "id" in fb) or now - datetime.fromisoformat(first) > timedelta(days=14): continue
         if not set_token(q["token_secret"], q.get("page_id", "")): continue
-        row = {"account": q["account"], "post": q["post"], "posted_at": ig["at"], "permalink": ig.get("permalink", ""), "pulled_at": now.isoformat(timespec="seconds")}
-        for m in ("reach", "views", "likes", "comments", "saved", "shares"):
-            try: row[m] = api("GET", f"{ig['id']}/insights", metric=m)["data"][0]["values"][0]["value"]
-            except Exception as e: row.setdefault("errors", []).append(f"{m}: {str(e)[:120]}")
+        row = metrics.get(q["id"], {})
+        row.update({"account": q["account"], "post": q["post"], "posted_at": first, "permalink": ig.get("permalink", ""), "pulled_at": now.isoformat(timespec="seconds")})
+        row.pop("errors", None)
+        if "id" in ig:
+            for m in ("reach", "views", "likes", "comments", "saved", "shares"):
+                try: row[m] = api("GET", f"{ig['id']}/insights", metric=m)["data"][0]["values"][0]["value"]
+                except Exception as e: row.setdefault("errors", []).append(f"ig {m}: {str(e)[:120]}")
+        if "id" in fb:
+            f = {"posted_at": fb["at"], "permalink": fb.get("permalink", "")}
+            try:
+                d = api("GET", fb["id"], fields="reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares")
+                f.update(likes=d.get("reactions", {}).get("summary", {}).get("total_count"),
+                         comments=d.get("comments", {}).get("summary", {}).get("total_count"), shares=d.get("shares", {}).get("count", 0))
+            except Exception as e: row.setdefault("errors", []).append(f"fb fields: {str(e)[:120]}")
+            for m, key in (("post_media_view", "views"), ("post_impressions_unique", "reach")):
+                try: f[key] = api("GET", f"{fb['id']}/insights", metric=m)["data"][0]["values"][0]["value"]
+                except Exception as e: row.setdefault("errors", []).append(f"fb {m}: {str(e)[:120]}")
+            row["fb"] = f
         metrics[q["id"]] = row
     metrics["_last_pull"] = now.isoformat(timespec="seconds")
     json.dump(metrics, open(METRICS, "w"), indent=1)
