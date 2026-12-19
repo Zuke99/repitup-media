@@ -1,0 +1,27 @@
+name: meta-publish
+# Publishes due posts from meta/queue.json to Instagram + Facebook. Free (public repo, official Graph API).
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"   # every 20 min; GitHub may start scheduled runs a few minutes late
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: meta-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: publish due posts
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python3 meta/publish.py
+      - name: save status
+        run: |
+          git config user.name "meta-publisher"
+          git config user.email "actions@users.noreply.github.com"
+          git add meta/queue.json
+          git diff --cached --quiet || (git commit -m "meta: publish status" && (git push || (git pull --rebase && git push)))
