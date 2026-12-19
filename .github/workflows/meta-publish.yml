@@ -17,7 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: publish due posts
         env:
-          META_SECRETS: ${{ toJSON(secrets) }}   # each queue entry names its account's secret
+          # one line per account (name = token_secret in config/accounts.yaml); added when an account is connected
+          META_TOKEN_SLIDESHOW_1: ${{ secrets.META_TOKEN_SLIDESHOW_1 }}
         run: python3 meta/publish.py
       - name: save status
         run: |

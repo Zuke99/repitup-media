@@ -2,7 +2,7 @@
 
 Runs in GitHub Actions (.github/workflows/meta-publish.yml). Each queue entry names its account's GitHub secret
 (`token_secret`): a long-lived Facebook Page token whose Page is linked to that Instagram professional account.
-All repo secrets arrive as JSON in META_SECRETS. Free: official Meta Graph API.
+The workflow passes each account's secret as an env var of the same name. Free: official Meta Graph API.
 - A Meta "action blocked"/spam error pauses that account for 72h (meta/health.json); the daily run tells the user.
 - Every 6h it pulls IG insights (reach, views, likes, comments, saves, shares) of the last 14 days' posts into
   meta/metrics.json: the warm-up ramp uses reach to decide when an account may post more.
@@ -14,7 +14,7 @@ import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 GRAPH = os.environ.get("GRAPH_URL", "https://graph.facebook.com")
-SECRETS = json.loads(os.environ.get("META_SECRETS") or "{}")
+SECRETS = {**json.loads(os.environ.get("META_SECRETS") or "{}"), **{k: v for k, v in os.environ.items() if k.startswith("META_TOKEN_") and v}}
 TOKEN = ""  # set per account before each call
 HERE = os.path.dirname(os.path.abspath(__file__))
 HEALTH, METRICS = os.path.join(HERE, "health.json"), os.path.join(HERE, "metrics.json")
