@@ -3,7 +3,12 @@ name: meta-publish
 on:
   schedule:
     - cron: "7,27,47 * * * *"   # every 20 min; GitHub may start scheduled runs a few minutes late
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      check_tokens:
+        description: "Only check the tokens (prints Page/Instagram names and ids, never tokens). Publishes nothing."
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -19,6 +24,7 @@ jobs:
         env:
           # one line per account (name = token_secret in config/accounts.yaml); added when an account is connected
           META_TOKEN_SLIDESHOW_1: ${{ secrets.META_TOKEN_SLIDESHOW_1 }}
+          CHECK_TOKENS: ${{ inputs.check_tokens && '1' || '' }}
         run: python3 meta/publish.py
       - name: save status
         run: |

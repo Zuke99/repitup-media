@@ -1,7 +1,8 @@
 """Publish due posts from meta/queue.json to Instagram (carousel) and the Facebook Page (multi-photo post).
 
 Runs in GitHub Actions (.github/workflows/meta-publish.yml). Each queue entry names its account's GitHub secret
-(`token_secret`): a long-lived Facebook Page token whose Page is linked to that Instagram professional account.
+(`token_secret`): a never-expiring system-user token from the business portfolio (swapped for its Page token
+ at run time), or a long-lived Page token. The Page must be linked to that Instagram professional account.
 The workflow passes each account's secret as an env var of the same name. Free: official Meta Graph API.
 - A Meta "action blocked"/spam error pauses that account for 72h (meta/health.json); the daily run tells the user.
 - Every 6h it pulls IG insights (reach, views, likes, comments, saves, shares) of the last 14 days' posts into
@@ -66,10 +67,32 @@ def publish_fb(page_id, post):
 
 def load(p, d): return json.load(open(p)) if os.path.exists(p) else d
 
-def set_token(name):
+_PAGE_TOKENS = {}
+
+def set_token(name, page_id=""):
+    """Use the account's secret. It may be a Page token, or a never-expiring system-user token from the business
+    portfolio: then swap it for the token of its Page (the one linked to Instagram, or `page_id` if given)."""
     global TOKEN
     TOKEN = SECRETS.get(name, "")
-    return bool(TOKEN)
+    if not TOKEN or DRY: return bool(TOKEN)
+    key = (name, page_id)
+    if key not in _PAGE_TOKENS:
+        _PAGE_TOKENS[key] = TOKEN
+        try:
+            pages = api("GET", "me/accounts", fields="id,name,access_token,instagram_business_account").get("data", [])
+            pick = [p for p in pages if p["id"] == page_id] or [p for p in pages if p.get("instagram_business_account")] or pages
+            if pick and pick[0].get("access_token"): _PAGE_TOKENS[key] = pick[0]["access_token"]
+        except RuntimeError: pass  # already a Page token: me/accounts does not apply
+    TOKEN = _PAGE_TOKENS[key]
+    return True
+
+def check_tokens():
+    """CHECK_TOKENS=1: print what each META_TOKEN_* secret can reach (names and ids only, never tokens)."""
+    for name in sorted(SECRETS):
+        try:
+            set_token(name); me = api("GET", "me", fields="id,name,instagram_business_account{id,username}")
+            print(f"{name}: page '{me.get('name')}' ({me.get('id')}), instagram:", me.get("instagram_business_account") or "NOT LINKED")
+        except Exception as e: print(f"{name}: ERROR {str(e)[:200]}")
 
 def pull_metrics(queue, now):
     metrics = load(METRICS, {})
@@ -77,7 +100,7 @@ def pull_metrics(queue, now):
     for q in queue:
         ig = q["status"].get("instagram", {})
         if "id" not in ig or now - datetime.fromisoformat(ig["at"]) > timedelta(days=14): continue
-        if not set_token(q["token_secret"]): continue
+        if not set_token(q["token_secret"], q.get("page_id", "")): continue
         row = {"account": q["account"], "post": q["post"], "posted_at": ig["at"], "permalink": ig.get("permalink", ""), "pulled_at": now.isoformat(timespec="seconds")}
         for m in ("reach", "views", "likes", "comments", "saved", "shares"):
             try: row[m] = api("GET", f"{ig['id']}/insights", metric=m)["data"][0]["values"][0]["value"]
@@ -87,6 +110,7 @@ def pull_metrics(queue, now):
     json.dump(metrics, open(METRICS, "w"), indent=1)
 
 def main():
+    if os.environ.get("CHECK_TOKENS") == "1": return check_tokens()
     queue = load(QUEUE, []); health = load(HEALTH, {})
     now = datetime.now(timezone.utc)
     if not DRY: pull_metrics(queue, now)
@@ -97,7 +121,7 @@ def main():
         stamp = now.isoformat(timespec="seconds")
         paused = health.get(acc, {}).get("paused_until")
         if paused and stamp < paused: print(f"{q['id']}: account {acc} paused until {paused}"); continue
-        if not DRY and not set_token(q.get("token_secret", "")):
+        if not DRY and not set_token(q.get("token_secret", ""), q.get("page_id", "")):
             print(f"{q['id']}: GitHub secret {q.get('token_secret')} is not set yet. Nothing published."); continue
         for plat in q["platforms"]:
             if plat in q["status"]: continue
