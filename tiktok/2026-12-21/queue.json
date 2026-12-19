@@ -1,5 +1,25 @@
 [
  {
+  "id": "1221-1",
+  "when": "2026-12-21T08:05:00-05:00",
+  "title": "sunday reset before another locked in week",
+  "caption": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine",
+  "sound": {
+   "label": "sonido original \u00b7 Nathan Ametista",
+   "music_id": "7694945249210206978",
+   "url": "https://www.tiktok.com/music/sonido-original-7694945249210206978",
+   "source_post": "https://www.tiktok.com/@hermannbrahhh/video/7715762513018653991"
+  },
+  "account": "",
+  "format": "slideshow",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "rewrite",
+   "cta_style": "silent_app_screen",
+   "slot_et": "08:00"
+  }
+ },
+ {
   "id": "s01-1A",
   "when": "2026-12-21T13:50:00-05:00",
   "title": "7 things i wish i knew before i started lifting",
@@ -10,11 +30,33 @@
    "url": "https://www.tiktok.com/music/som-original-7607639986556422933",
    "source_post": "https://www.tiktok.com/@dennis.looksmax/video/7689541619690867999"
   },
+  "account": "",
+  "format": "slideshow",
   "tags": {
    "sub_format": "tips_listicle",
    "hook_variant": "exact_original",
    "cta_style": "text_tip",
    "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1221-3",
+  "when": "2026-12-21T20:20:00-05:00",
+  "title": "\"stop lifting you'll look like a man.\"",
+  "caption": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation",
+  "sound": {
+   "label": "\u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0437\u0432\u0443\u043a \u00b7 HZY",
+   "music_id": "7688014509474253586",
+   "url": "https://www.tiktok.com/music/sound-7688014509474253586",
+   "source_post": "https://www.tiktok.com/@cloey_ward08/video/7708952827120389407"
+  },
+  "account": "",
+  "format": "slideshow",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip",
+   "slot_et": "20:00"
   }
  },
  {
@@ -28,6 +70,8 @@
    "url": "https://www.tiktok.com/music/original-sound-7617158339729885966",
    "source_post": "https://www.tiktok.com/@gymwithlevin/video/7699536758630812961"
   },
+  "account": "",
+  "format": "slideshow",
   "tags": {
    "sub_format": "photo_dump",
    "hook_variant": "exact_original",

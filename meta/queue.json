@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "id": "1221-1@slideshow-1",
+  "post": "1221-1",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-21T07:55:00-05:00",
+  "caption": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1221-1/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-1/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-1/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-1/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-1/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-1/06.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "rewrite",
+   "cta_style": "silent_app_screen"
+  },
+  "status": {}
+ },
+ {
+  "id": "s01-1A@slideshow-1",
+  "post": "s01-1A",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-21T13:40:00-05:00",
+  "caption": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/06.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/07.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1A/08.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ },
+ {
+  "id": "1221-3@slideshow-1",
+  "post": "1221-3",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-21T19:47:00-05:00",
+  "caption": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1221-3/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-3/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1221-3/03.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ }
+]
