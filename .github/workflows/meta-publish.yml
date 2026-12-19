@@ -17,11 +17,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: publish due posts
         env:
-          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_SECRETS: ${{ toJSON(secrets) }}   # each queue entry names its account's secret
         run: python3 meta/publish.py
       - name: save status
         run: |
           git config user.name "meta-publisher"
           git config user.email "actions@users.noreply.github.com"
-          git add meta/queue.json
+          git add meta/*.json
           git diff --cached --quiet || (git commit -m "meta: publish status" && (git push || (git pull --rebase && git push)))

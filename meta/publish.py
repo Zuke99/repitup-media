@@ -1,7 +1,11 @@
 """Publish due posts from meta/queue.json to Instagram (carousel) and the Facebook Page (multi-photo post).
 
-Runs in GitHub Actions (.github/workflows/meta-publish.yml). Needs one secret: META_PAGE_TOKEN, a long-lived Facebook
-Page access token whose Page is linked to the Instagram professional account. Free: official Meta Graph API.
+Runs in GitHub Actions (.github/workflows/meta-publish.yml). Each queue entry names its account's GitHub secret
+(`token_secret`): a long-lived Facebook Page token whose Page is linked to that Instagram professional account.
+All repo secrets arrive as JSON in META_SECRETS. Free: official Meta Graph API.
+- A Meta "action blocked"/spam error pauses that account for 72h (meta/health.json); the daily run tells the user.
+- Every 6h it pulls IG insights (reach, views, likes, comments, saves, shares) of the last 14 days' posts into
+  meta/metrics.json: the warm-up ramp uses reach to decide when an account may post more.
 - A post is due when its time has passed. Posts more than LATE_HOURS late are skipped, not dumped all at once.
 - At most MAX_PER_RUN posts per run. Status (ids, permalinks, errors) is written back into queue.json.
 - DRY_RUN=1 prints what would happen without calling Meta.
@@ -10,7 +14,11 @@ import json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 
 GRAPH = os.environ.get("GRAPH_URL", "https://graph.facebook.com")
-TOKEN = os.environ.get("META_PAGE_TOKEN", "")
+SECRETS = json.loads(os.environ.get("META_SECRETS") or "{}")
+TOKEN = ""  # set per account before each call
+HERE = os.path.dirname(os.path.abspath(__file__))
+HEALTH, METRICS = os.path.join(HERE, "health.json"), os.path.join(HERE, "metrics.json")
+BLOCK_WORDS = ("block", "spam", "restricted", "temporarily", "suspicious", "limit how often")
 DRY = os.environ.get("DRY_RUN") == "1"
 QUEUE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "queue.json")
 LATE_HOURS, MAX_PER_RUN = 6, 1
@@ -56,39 +64,69 @@ def publish_fb(page_id, post):
     pid = api("POST", f"{page_id}/feed", **params)["id"]
     return {"id": pid, "permalink": api("GET", pid, fields="permalink_url").get("permalink_url", "")}
 
+def load(p, d): return json.load(open(p)) if os.path.exists(p) else d
+
+def set_token(name):
+    global TOKEN
+    TOKEN = SECRETS.get(name, "")
+    return bool(TOKEN)
+
+def pull_metrics(queue, now):
+    metrics = load(METRICS, {})
+    if metrics.get("_last_pull") and now - datetime.fromisoformat(metrics["_last_pull"]) < timedelta(hours=6): return
+    for q in queue:
+        ig = q["status"].get("instagram", {})
+        if "id" not in ig or now - datetime.fromisoformat(ig["at"]) > timedelta(days=14): continue
+        if not set_token(q["token_secret"]): continue
+        row = {"account": q["account"], "post": q["post"], "posted_at": ig["at"], "permalink": ig.get("permalink", ""), "pulled_at": now.isoformat(timespec="seconds")}
+        for m in ("reach", "views", "likes", "comments", "saved", "shares"):
+            try: row[m] = api("GET", f"{ig['id']}/insights", metric=m)["data"][0]["values"][0]["value"]
+            except Exception as e: row.setdefault("errors", []).append(f"{m}: {str(e)[:120]}")
+        metrics[q["id"]] = row
+    metrics["_last_pull"] = now.isoformat(timespec="seconds")
+    json.dump(metrics, open(METRICS, "w"), indent=1)
+
 def main():
-    queue = json.load(open(QUEUE)) if os.path.exists(QUEUE) else []
+    queue = load(QUEUE, []); health = load(HEALTH, {})
     now = datetime.now(timezone.utc)
-    due = [q for q in queue if datetime.fromisoformat(q["when"]) <= now
-           and any(p not in q["status"] for p in q["platforms"])]
-    if not due: print("nothing due"); return
-    if not TOKEN and not DRY:  # soft exit: no red failed runs (and no failure emails) before the token is set up
-        print(f"{len(due)} post(s) due, but META_PAGE_TOKEN is not set yet (repo Settings -> Secrets -> Actions). Nothing published."); return
-    page = {"id": "PAGE", "instagram_business_account": {"id": "IG"}} if DRY else api("GET", "me", fields="id,name,instagram_business_account")
-    ig_id = (page.get("instagram_business_account") or {}).get("id")
-    done = 0
+    if not DRY: pull_metrics(queue, now)
+    due = [q for q in queue if datetime.fromisoformat(q["when"]) <= now and any(p not in q["status"] for p in q["platforms"])]
+    done, pages = 0, {}
     for q in due:
-        late = now - datetime.fromisoformat(q["when"])
+        acc, late = q.get("account", "?"), now - datetime.fromisoformat(q["when"])
+        stamp = now.isoformat(timespec="seconds")
+        paused = health.get(acc, {}).get("paused_until")
+        if paused and stamp < paused: print(f"{q['id']}: account {acc} paused until {paused}"); continue
+        if not DRY and not set_token(q.get("token_secret", "")):
+            print(f"{q['id']}: GitHub secret {q.get('token_secret')} is not set yet. Nothing published."); continue
         for plat in q["platforms"]:
             if plat in q["status"]: continue
-            stamp = now.isoformat(timespec="seconds")
             if late > timedelta(hours=LATE_HOURS):
                 q["status"][plat] = {"skipped": f"{late} late", "at": stamp}; continue
             if done >= MAX_PER_RUN: break
             try:
                 if DRY: res = {"dry_run": True}
-                elif plat == "instagram":
-                    if not ig_id: raise RuntimeError("the Page has no linked Instagram professional account")
-                    res = publish_ig(ig_id, q)
-                else: res = publish_fb(page["id"], q)
+                else:
+                    if acc not in pages: pages[acc] = api("GET", "me", fields="id,name,instagram_business_account")
+                    page = pages[acc]; ig_id = (page.get("instagram_business_account") or {}).get("id")
+                    if plat == "instagram":
+                        if not ig_id: raise RuntimeError("the Page has no linked Instagram professional account")
+                        res = publish_ig(ig_id, q)
+                    else: res = publish_fb(page["id"], q)
                 q["status"][plat] = dict(res, at=stamp); print("published", plat, q["id"], res.get("permalink", ""))
             except Exception as e:
-                errs = q.setdefault("errors", []); errs.append({"platform": plat, "at": stamp, "error": str(e)[:400]})
-                print("FAILED", plat, q["id"], e)
+                msg = str(e); errs = q.setdefault("errors", []); errs.append({"platform": plat, "at": stamp, "error": msg[:400]})
+                print("FAILED", plat, q["id"], msg)
+                if any(w in msg.lower() for w in BLOCK_WORDS):
+                    health[acc] = {"paused_until": (now + timedelta(hours=72)).isoformat(timespec="seconds"), "reason": msg[:200], "at": stamp}
+                    print(f"account {acc} paused 72h: Meta block/spam signal"); break
                 if len([x for x in errs if x["platform"] == plat]) >= 3:
-                    q["status"][plat] = {"failed": str(e)[:200], "at": stamp}
-        if any(p in q["status"] and "id" in q["status"][p] for p in q["platforms"]): done += 1
-    if not DRY: json.dump(queue, open(QUEUE, "w"), indent=1, ensure_ascii=False)
+                    q["status"][plat] = {"failed": msg[:200], "at": stamp}
+        if any("id" in q["status"].get(p, {}) for p in q["platforms"]): done += 1
+    if not due: print("nothing due")
+    if not DRY:
+        json.dump(queue, open(QUEUE, "w"), indent=1, ensure_ascii=False)
+        json.dump(health, open(HEALTH, "w"), indent=1)
 
 if __name__ == "__main__":
     main()
