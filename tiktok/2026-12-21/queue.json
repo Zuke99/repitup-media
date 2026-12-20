@@ -63,6 +63,43 @@
   }
  },
  {
+  "id": "1222-1",
+  "when": "2026-12-22T07:59:00-05:00",
+  "title": "how to make the most out of every gym session to actually progress",
+  "caption": "took me way too long to figure these out #gymtok #gymadvice #gymtips #selfimprovement #fyp",
+  "sound": {
+   "label": "original sound \u00b7 everlo",
+   "music_id": "7631312043487873805",
+   "url": "https://www.tiktok.com/music/original-sound-7631312043487873805",
+   "source_post": "https://www.tiktok.com/@t.clarzx/video/7714520942076038408"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "1222-2",
+  "when": "2026-12-22T13:15:00-05:00",
+  "title": "pov: cleaning your fyp",
+  "caption": "ur fyp after this one >> #motivation #gymtok #discipline #lockedin #fyp",
+  "sound": null,
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen",
+   "slot_et": "13:30"
+  }
+ },
+ {
   "id": "s01-1B",
   "when": "2026-12-22T19:55:00-05:00",
   "title": "getting better everyday",
@@ -80,6 +117,22 @@
    "sub_format": "photo_dump",
    "hook_variant": "exact_original",
    "cta_style": "silent_app_screen",
+   "slot_et": "20:00"
+  }
+ },
+ {
+  "id": "1222-3",
+  "when": "2026-12-22T20:20:00-05:00",
+  "title": "discipline looks boring until you see what it builds",
+  "caption": "boring is undefeated fr #discipline #gymtok #gymmotivation #consistency",
+  "sound": null,
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip",
    "slot_et": "20:00"
   }
  }

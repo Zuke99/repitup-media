@@ -87,5 +87,97 @@
    "cta_style": "text_tip"
   },
   "status": {}
+ },
+ {
+  "id": "1222-3@slideshow-1",
+  "post": "1222-3",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-22T07:54:00-05:00",
+  "caption": "boring is undefeated fr #discipline #gymtok #gymmotivation #consistency",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1222-3/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-3/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-3/03.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ },
+ {
+  "id": "1222-2@slideshow-1",
+  "post": "1222-2",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-22T13:22:00-05:00",
+  "caption": "ur fyp after this one >> #motivation #gymtok #discipline #lockedin #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1222-2/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/06.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/07.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/08.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1222-2/09.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen"
+  },
+  "status": {}
+ },
+ {
+  "id": "s01-1B@slideshow-1",
+  "post": "s01-1B",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-22T19:51:00-05:00",
+  "caption": "day 41 no skips 🤞 #gymtok #discipline #gymmotivation #thatgirl #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/06.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/07.jpg",
+   "https://zuke99.github.io/repitup-media/meta/s01-1B/08.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen"
+  },
+  "status": {}
  }
 ]
