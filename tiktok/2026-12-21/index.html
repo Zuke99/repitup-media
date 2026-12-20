@@ -27,7 +27,7 @@ button.primary{background:var(--acc);color:#000}button.ok{background:var(--ok);c
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#000;padding:10px 16px;border-radius:20px;display:none;font-weight:600}
 </style></head><body>
 <header><h1>posting queue · week of 2026-12-21</h1>
-<p>4 posts · <a href="../">all weeks</a> · <a href="calendar.ics">reminders</a> · times in your time zone</p>
+<p>4 posts · <a href="../">all weeks</a> · <a href="calendar.ics">reminders</a> · times in <b>IST</b> (India) · enter them as shown in TikTok Studio</p>
 <div class="tabs"><button id="t-todo" onclick="setTab('todo')"></button><button id="t-done" onclick="setTab('done')"></button></div></header>
 <main id="list"></main><div class="toast" id="toast"></div>
 <script>
@@ -45,9 +45,11 @@ function render() {
   if (!list.length) { $('#list').innerHTML = `<div class="empty">${tab === 'todo' ? 'all scheduled for this week ✅' : 'nothing scheduled yet'}</div>`; return; }
   $('#list').innerHTML = list.map(p => {
     const d = new Date(p.when);
-    const when = d.toLocaleString([], {weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'});
+    // the poster's phone is set to IST, so TikTok Studio schedules in IST: show IST big, US Eastern small
+    const when = d.toLocaleString('en-US', {timeZone:'Asia/Kolkata', weekday:'short', month:'short', day:'numeric', hour:'numeric', minute:'2-digit'}) + ' IST';
+    const et = d.toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'2-digit'}) + ' US Eastern';
     return `<section class="card ${done(p.id) ? 'done' : ''}" id="${p.id}">
-      <div class="top"><div class="when">${when}</div><div class="id">${p.id} · ${p.video ? 'video' : p.slides.length + ' slides'}</div></div>
+      <div class="top"><div><div class="when">${when}</div><div class="id">= ${et}</div></div><div class="id">${p.id} · ${p.video ? 'video' : p.slides.length + ' slides'}</div></div>
       ${p.account ? `<div class="acct">post from @${p.account}</div>` : ''}
       <div class="thumbs">${p.video ? `<video src="${p.slides[0]}" poster="${p.poster}" controls playsinline muted preload="none"></video>` : p.slides.map(s => `<img loading="lazy" src="${s}">`).join('')}</div>
       ${p.sound ? `<div class="sound">🎵 <div><a href="${p.sound.url}">${p.sound.label}</a><br><a class="alt" href="${p.sound.source_post}">open original post</a></div></div>` : ''}
@@ -64,7 +66,7 @@ function render() {
       ${p.video ? '' : '<li>title: tap <b>copy title</b>, paste it in the title box</li>'}
       <li>description: paste (copy it again with <b>copy description</b> if needed)</li>
       <li>sound: add <b>${p.sound ? p.sound.label : (p.format === 'fastcuts' ? 'a dark slowed sound (e.g. Lollipop Remix · Patek, or Black and Yellow slowed)' : 'a trending sound')}</b>${p.sound ? ' (or open the 🎵 link above)' : ''}</li>
-      <li>schedule for the time above, then tap <b>✅ scheduled</b></li></ol></section>`;
+      <li>schedule for the <b>IST</b> time above, then tap <b>✅ scheduled</b></li></ol></section>`;
   }).join('');
   if (location.hash) { const id = location.hash.slice(1); if (done(id) && tab === 'todo') { tab = 'done'; return render(); } document.getElementById(id)?.scrollIntoView(); }
 }
