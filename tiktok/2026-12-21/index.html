@@ -7,6 +7,8 @@
 header{position:sticky;top:0;background:var(--bg);padding:14px 16px;border-bottom:1px solid #26282d;z-index:2}
 h1{font-size:18px;margin:0}header p{margin:4px 0 0;color:var(--mute);font-size:13px}
 header a{color:var(--acc)}
+#prof{width:100%;margin-top:10px;padding:11px 10px;font-size:15px;font-weight:600;border-radius:10px;border:1px solid #33363c;background:#1a1c20;color:var(--ink)}
+.acct.instagram{background:#e1306c22;color:#ff6a95}.acct.facebook{background:#1877f222;color:#6aa8ff}
 .tabs{display:flex;gap:8px;margin-top:10px}.tabs button{flex:1;padding:10px;font-size:14px}
 .tabs button.on{background:var(--acc);color:#000}.empty{color:var(--mute);text-align:center;padding:40px 10px}
 main{padding:12px;max-width:560px;margin:auto}
@@ -27,18 +29,35 @@ button.primary{background:var(--acc);color:#000}button.ok{background:var(--ok);c
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:#000;padding:10px 16px;border-radius:20px;display:none;font-weight:600}
 </style></head><body>
 <header><h1>posting queue · week of 2026-12-21</h1>
-<p>4 posts · <a href="../">all weeks</a> · <a href="calendar.ics">reminders</a> · times in <b>IST</b> (India) · enter them as shown in TikTok Studio</p>
+<p>4 posts · <a href="../">all weeks</a> · <a href="calendar.ics">reminders</a> · times in <b>IST</b> (India) · enter them as shown in the app</p>
+<select id="prof" onchange="setProf(this.value)"></select>
 <div class="tabs"><button id="t-todo" onclick="setTab('todo')"></button><button id="t-done" onclick="setTab('done')"></button></div></header>
 <main id="list"></main><div class="toast" id="toast"></div>
 <script>
-const POSTS = [{"id": "1221-1", "when": "2026-12-21T08:05:00-05:00", "caption": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine", "caption_html": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine", "title": "sunday reset before another locked in week", "title_html": "sunday reset before another locked in week", "sound": {"label": "sonido original \u00b7 Nathan Ametista", "music_id": "7694945249210206978", "url": "https://www.tiktok.com/music/sonido-original-7694945249210206978", "source_post": "https://www.tiktok.com/@hermannbrahhh/video/7715762513018653991"}, "tags": {"sub_format": "photo_dump", "hook_variant": "rewrite", "cta_style": "silent_app_screen", "slot_et": "08:00"}, "account": "", "format": "slideshow", "video": false, "poster": "", "slides": ["1221-1/01.jpg", "1221-1/02.jpg", "1221-1/03.jpg", "1221-1/04.jpg", "1221-1/05.jpg", "1221-1/06.jpg"]}, {"id": "s01-1A", "when": "2026-12-21T13:50:00-05:00", "caption": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "caption_html": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "title": "7 things i wish i knew before i started lifting", "title_html": "7 things i wish i knew before i started lifting", "sound": {"label": "som original \u00b7 guilherme", "music_id": "7607639986556422933", "url": "https://www.tiktok.com/music/som-original-7607639986556422933", "source_post": "https://www.tiktok.com/@dennis.looksmax/video/7689541619690867999"}, "tags": {"sub_format": "tips_listicle", "hook_variant": "exact_original", "cta_style": "text_tip", "slot_et": "13:30"}, "account": "", "format": "slideshow", "video": false, "poster": "", "slides": ["s01-1A/01.jpg", "s01-1A/02.jpg", "s01-1A/03.jpg", "s01-1A/04.jpg", "s01-1A/05.jpg", "s01-1A/06.jpg", "s01-1A/07.jpg", "s01-1A/08.jpg"]}, {"id": "1221-3", "when": "2026-12-21T20:20:00-05:00", "caption": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation", "caption_html": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation", "title": "\"stop lifting you'll look like a man.\"", "title_html": "&quot;stop lifting you&#x27;ll look like a man.&quot;", "sound": {"label": "\u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0437\u0432\u0443\u043a \u00b7 HZY", "music_id": "7688014509474253586", "url": "https://www.tiktok.com/music/sound-7688014509474253586", "source_post": "https://www.tiktok.com/@cloey_ward08/video/7708952827120389407"}, "tags": {"sub_format": "relatable_meme", "hook_variant": "exact_original", "cta_style": "text_tip", "slot_et": "20:00"}, "account": "", "format": "slideshow", "video": false, "poster": "", "slides": ["1221-3/01.jpg", "1221-3/02.jpg", "1221-3/03.jpg"]}, {"id": "s01-1B", "when": "2026-12-22T19:55:00-05:00", "caption": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "caption_html": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "title": "getting better everyday", "title_html": "getting better everyday", "sound": {"label": "original sound \u00b7 Elite Motivation", "music_id": "7617158339729885966", "url": "https://www.tiktok.com/music/original-sound-7617158339729885966", "source_post": "https://www.tiktok.com/@gymwithlevin/video/7699536758630812961"}, "tags": {"sub_format": "photo_dump", "hook_variant": "exact_original", "cta_style": "silent_app_screen", "slot_et": "20:00"}, "account": "", "format": "slideshow", "video": false, "poster": "", "slides": ["s01-1B/01.jpg", "s01-1B/02.jpg", "s01-1B/03.jpg", "s01-1B/04.jpg", "s01-1B/05.jpg", "s01-1B/06.jpg", "s01-1B/07.jpg", "s01-1B/08.jpg"]}];
+const POSTS = [{"id": "1221-1", "when": "2026-12-21T08:05:00-05:00", "caption": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine", "caption_html": "sauna then church then meal prep. sundays hit different #lockedin #sundayreset #gymtok #gymroutine", "title": "sunday reset before another locked in week", "title_html": "sunday reset before another locked in week", "sound": {"label": "sonido original \u00b7 Nathan Ametista", "music_id": "7694945249210206978", "url": "https://www.tiktok.com/music/sonido-original-7694945249210206978", "source_post": "https://www.tiktok.com/@hermannbrahhh/video/7715762513018653991"}, "tags": {"sub_format": "photo_dump", "hook_variant": "rewrite", "cta_style": "silent_app_screen", "slot_et": "08:00"}, "account": "naisha.fit", "format": "slideshow", "platform": "tiktok", "video": false, "poster": "", "slides": ["1221-1/01.jpg", "1221-1/02.jpg", "1221-1/03.jpg", "1221-1/04.jpg", "1221-1/05.jpg", "1221-1/06.jpg"]}, {"id": "s01-1A", "when": "2026-12-21T13:50:00-05:00", "caption": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "caption_html": "#2 is the only reason i still go ngl #gymtok #gymtips #beginnergym #gymmotivation #fyp", "title": "7 things i wish i knew before i started lifting", "title_html": "7 things i wish i knew before i started lifting", "sound": {"label": "som original \u00b7 guilherme", "music_id": "7607639986556422933", "url": "https://www.tiktok.com/music/som-original-7607639986556422933", "source_post": "https://www.tiktok.com/@dennis.looksmax/video/7689541619690867999"}, "tags": {"sub_format": "tips_listicle", "hook_variant": "exact_original", "cta_style": "text_tip", "slot_et": "13:30"}, "account": "naisha.fit", "format": "slideshow", "platform": "tiktok", "video": false, "poster": "", "slides": ["s01-1A/01.jpg", "s01-1A/02.jpg", "s01-1A/03.jpg", "s01-1A/04.jpg", "s01-1A/05.jpg", "s01-1A/06.jpg", "s01-1A/07.jpg", "s01-1A/08.jpg"]}, {"id": "1221-3", "when": "2026-12-21T20:20:00-05:00", "caption": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation", "caption_html": "they really thought that one would work on me #gymgirl #girlswholift #gymtok #liftingmotivation", "title": "\"stop lifting you'll look like a man.\"", "title_html": "&quot;stop lifting you&#x27;ll look like a man.&quot;", "sound": {"label": "\u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0437\u0432\u0443\u043a \u00b7 HZY", "music_id": "7688014509474253586", "url": "https://www.tiktok.com/music/sound-7688014509474253586", "source_post": "https://www.tiktok.com/@cloey_ward08/video/7708952827120389407"}, "tags": {"sub_format": "relatable_meme", "hook_variant": "exact_original", "cta_style": "text_tip", "slot_et": "20:00"}, "account": "naisha.fit", "format": "slideshow", "platform": "tiktok", "video": false, "poster": "", "slides": ["1221-3/01.jpg", "1221-3/02.jpg", "1221-3/03.jpg"]}, {"id": "s01-1B", "when": "2026-12-22T19:55:00-05:00", "caption": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "caption_html": "day 41 no skips \ud83e\udd1e #gymtok #discipline #gymmotivation #thatgirl #fyp", "title": "getting better everyday", "title_html": "getting better everyday", "sound": {"label": "original sound \u00b7 Elite Motivation", "music_id": "7617158339729885966", "url": "https://www.tiktok.com/music/original-sound-7617158339729885966", "source_post": "https://www.tiktok.com/@gymwithlevin/video/7699536758630812961"}, "tags": {"sub_format": "photo_dump", "hook_variant": "exact_original", "cta_style": "silent_app_screen", "slot_et": "20:00"}, "account": "naisha.fit", "format": "slideshow", "platform": "tiktok", "video": false, "poster": "", "slides": ["s01-1B/01.jpg", "s01-1B/02.jpg", "s01-1B/03.jpg", "s01-1B/04.jpg", "s01-1B/05.jpg", "s01-1B/06.jpg", "s01-1B/07.jpg", "s01-1B/08.jpg"]}];
 const $ = s => document.querySelector(s);
 const toast = m => { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; setTimeout(() => t.style.display = 'none', 1800); };
 const done = id => localStorage.getItem('posted:' + id) === '1';
 let tab = 'todo';
+const PNAME = {tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook'};
+const pkey = p => p.platform + ':' + p.account;
+const PORDER = ['tiktok', 'instagram', 'facebook'];
+const PROFS = [...new Set(POSTS.map(pkey))].sort((a, b) => PORDER.indexOf(a.split(':')[0]) - PORDER.indexOf(b.split(':')[0]) || a.localeCompare(b));
+let prof = PROFS.includes(localStorage.getItem('profile')) ? localStorage.getItem('profile') : 'all';
 function setTab(t) { tab = t; render(); window.scrollTo(0, 0); }
+function setProf(v) { prof = v; localStorage.setItem('profile', v); render(); window.scrollTo(0, 0); }
+function profMenu() {
+  // every option says how many posts are still unscheduled, so the open dropdown shows what is pending where
+  const left = k => POSTS.filter(p => (k === 'all' || pkey(p) === k) && !done(p.id)).length;
+  const lbl = k => { const n = left(k); return n ? `${n} unscheduled` : 'all scheduled ✓'; };
+  $('#prof').innerHTML = [`<option value="all">All profiles · ${lbl('all')}</option>`].concat(PROFS.map(k => {
+    const [pl, ac] = k.split(':'); return `<option value="${k}">${PNAME[pl] || pl} · @${ac} · ${lbl(k)}</option>`; })).join('');
+  $('#prof').value = prof;
+}
 function render() {
-  const todo = POSTS.filter(p => !done(p.id)), fin = POSTS.filter(p => done(p.id));
+  profMenu();
+  const mine = POSTS.filter(p => prof === 'all' || pkey(p) === prof);
+  const todo = mine.filter(p => !done(p.id)), fin = mine.filter(p => done(p.id));
   $('#t-todo').textContent = `to schedule (${todo.length})`; $('#t-done').textContent = `scheduled (${fin.length})`;
   $('#t-todo').className = tab === 'todo' ? 'on' : ''; $('#t-done').className = tab === 'done' ? 'on' : '';
   const list = tab === 'todo' ? todo : fin;
@@ -50,25 +69,36 @@ function render() {
     const et = d.toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'2-digit'}) + ' US Eastern';
     return `<section class="card ${done(p.id) ? 'done' : ''}" id="${p.id}">
       <div class="top"><div><div class="when">${when}</div><div class="id">= ${et}</div></div><div class="id">${p.id} · ${p.video ? 'video' : p.slides.length + ' slides'}</div></div>
-      ${p.account ? `<div class="acct">post from @${p.account}</div>` : ''}
+      ${p.account ? `<div class="acct ${p.platform}">${PNAME[p.platform]} · post from @${p.account}</div>` : ''}
       <div class="thumbs">${p.video ? `<video src="${p.slides[0]}" poster="${p.poster}" controls playsinline muted preload="none"></video>` : p.slides.map(s => `<img loading="lazy" src="${s}">`).join('')}</div>
       ${p.sound ? `<div class="sound">🎵 <div><a href="${p.sound.url}">${p.sound.label}</a><br><a class="alt" href="${p.sound.source_post}">open original post</a></div></div>` : ''}
       ${p.video ? '' : `<div class="lbl">title</div><div class="cap">${p.title_html}</div>`}
       <div class="lbl">description</div><div class="cap">${p.caption_html}</div>
       <div class="btns">
-        <button class="primary" style="grid-column:1/-1" onclick="shareSlides('${p.id}')">📲 share ${p.video ? 'video' : 'slides'} to tiktok <small>(copies description too)</small></button>
+        <button class="primary" style="grid-column:1/-1" onclick="shareSlides('${p.id}')">📲 share ${p.video ? 'video' : 'slides'} to ${PNAME[p.platform].toLowerCase()} <small>(copies description too)</small></button>
         ${p.video ? '' : `<button onclick="copyText('${p.id}','title')">📋 copy title</button>`}
         <button ${p.video ? 'style="grid-column:1/-1"' : ''} onclick="copyText('${p.id}','caption')">📋 copy description</button>
         <button class="${done(p.id) ? '' : 'ok'}" style="grid-column:1/-1" onclick="toggleDone('${p.id}')">${done(p.id) ? '↩︎ undo' : '✅ scheduled'}</button>
       </div>
-      <ol class="steps">${p.account ? `<li>switch TikTok Studio to <b>@${p.account}</b> first</li>` : ''}
+      <ol class="steps">${p.platform !== 'tiktok' ? metaSteps(p) : `${p.account ? `<li>switch TikTok Studio to <b>@${p.account}</b> first</li>` : ''}
       <li>tap <b>📲 share</b> → <b>TikTok Studio</b> (${p.video ? 'the video goes in' : `all ${p.slides.length} slides go in, in order,`} and the description is already copied)</li>
       ${p.video ? '' : '<li>title: tap <b>copy title</b>, paste it in the title box</li>'}
       <li>description: paste (copy it again with <b>copy description</b> if needed)</li>
       <li>sound: add <b>${p.sound ? p.sound.label : (p.format === 'fastcuts' ? 'a dark slowed sound (e.g. Lollipop Remix · Patek, or Black and Yellow slowed)' : 'a trending sound')}</b>${p.sound ? ' (or open the 🎵 link above)' : ''}</li>
-      <li>schedule for the <b>IST</b> time above, then tap <b>✅ scheduled</b></li></ol></section>`;
+      <li>schedule for the <b>IST</b> time above, then tap <b>✅ scheduled</b></li>`}</ol></section>`;
   }).join('');
   if (location.hash) { const id = location.hash.slice(1); if (done(id) && tab === 'todo') { tab = 'done'; return render(); } document.getElementById(id)?.scrollIntoView(); }
+}
+const SONG = 'Lollipop (Remix) · Patek, or Black and Yellow slowed, or any dark slowed song';
+function metaSteps(p) {
+  if (p.platform === 'instagram') return `<li>open Instagram as <b>@${p.account}</b> (switch accounts first)</li>
+      <li>tap <b>📲 share</b> → <b>Instagram</b> → <b>Reels</b> (the description is already copied)</li>
+      <li>music: tap 🎵 and search <b>${SONG}</b>, start it on the drop</li>
+      <li>Next → paste the description → <b>More options</b> → <b>Schedule</b> → the <b>IST</b> time above, then tap <b>✅ scheduled</b></li>`;
+  return `<li>tap <b>📲 share</b> → <b>Save Video</b> (the description is already copied)</li>
+      <li>open the Facebook app as the <b>${p.account}</b> page → <b>Create</b> → <b>Reel</b> → pick the video</li>
+      <li>music: tap 🎵 and search <b>${SONG}</b></li>
+      <li>Next → paste the description → <b>Scheduling options</b> → the <b>IST</b> time above, then tap <b>✅ scheduled</b></li>`;
 }
 const FILES = {};  // slides are fetched ahead of time, so the share sheet opens instantly on tap (iOS needs that)
 async function prep(id) {
@@ -85,7 +115,7 @@ async function shareSlides(id) {
   try { await navigator.clipboard.writeText(p.caption); } catch {}
   try {
     const files = await prep(id);
-    if (navigator.canShare && navigator.canShare({files})) { await navigator.share({files}); toast('description copied, paste it in tiktok'); return; }
+    if (navigator.canShare && navigator.canShare({files})) { await navigator.share({files}); toast('description copied, paste it in ' + PNAME[p.platform].toLowerCase()); return; }
     for (const f of files) {
       const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name;
       document.body.appendChild(a); a.click(); a.remove(); await new Promise(r => setTimeout(r, 350));
