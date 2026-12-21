@@ -27,7 +27,14 @@
    "hook_variant": "rewrite",
    "cta_style": "silent_app_screen"
   },
-  "status": {}
+  "status": {},
+  "errors": [
+   {
+    "platform": "instagram",
+    "at": "2026-12-21T16:19:32+00:00",
+    "error": "GET me: 400 API access blocked."
+   }
+  ]
  },
  {
   "id": "s01-1A@slideshow-1",
