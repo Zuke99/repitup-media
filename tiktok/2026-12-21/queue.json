@@ -231,5 +231,111 @@
    "cta_style": "text_tip",
    "slot_et": "20:00"
   }
+ },
+ {
+  "id": "1223-1",
+  "when": "2026-12-23T07:54:00-05:00",
+  "title": "things nobody tells you before your first gym session (would've saved me sm anxiety)",
+  "caption": "first day nerves are so real but it gets better #gymgirl #beginnergym #gymanxiety #gymtok #fyp",
+  "sound": null,
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "1223-f1",
+  "when": "2026-12-23T13:24:00-05:00",
+  "title": "rule #2 tired is not a reason.",
+  "caption": "rule #2. tired is not a reason. #lockin #discipline #winterarc #consistency #mindset",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r02",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1223-f1-ig",
+  "when": "2026-12-23T13:26:00-05:00",
+  "title": "rule #2 tired is not a reason.",
+  "caption": "rule #2. tired is not a reason. #lockin #discipline #winterarc #consistency #mindset",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r02",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1223-f1-fb",
+  "when": "2026-12-23T13:31:00-05:00",
+  "title": "rule #2 tired is not a reason.",
+  "caption": "rule #2. tired is not a reason. #lockin #discipline #winterarc #consistency #mindset",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r02",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1223-2",
+  "when": "2026-12-23T13:34:00-05:00",
+  "title": "the gym accidentally made my whole life change.",
+  "caption": "did not see any of this coming ngl #gym #selfimprovement #gymtok #motivation",
+  "sound": {
+   "label": "original sound \u00b7 cfcbongzinho",
+   "music_id": "7604196008492288790",
+   "url": "https://www.tiktok.com/music/original-sound-7604196008492288790",
+   "source_post": "https://www.tiktok.com/@addiurdal22/video/7698029424280603926"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1223-3",
+  "when": "2026-12-23T20:03:00-05:00",
+  "title": "deciding to start working out changed my life in ways i cant explain",
+  "caption": "started for the mirror stayed for my head #gymtok #gymmotivation #mentalhealth #relatable #fyp",
+  "sound": {
+   "label": "\u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0437\u0432\u0443\u043a \u00b7 Shingun",
+   "music_id": "7665472187240844053",
+   "url": "https://www.tiktok.com/music/sound-7665472187240844053",
+   "source_post": "https://www.tiktok.com/@took_by_ethan/video/7700394087064571166"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "rewrite",
+   "cta_style": "silent_app_screen",
+   "slot_et": "20:00"
+  }
  }
 ]
