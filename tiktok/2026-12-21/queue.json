@@ -21,6 +21,54 @@
   }
  },
  {
+  "id": "1221-f1",
+  "when": "2026-12-21T13:17:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. #lockin #discipline #gymtok #mindset #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1221-f1-ig",
+  "when": "2026-12-21T13:28:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. #lockin #discipline #gymtok #mindset #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1221-f1-fb",
+  "when": "2026-12-21T13:33:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. #lockin #discipline #gymtok #mindset #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
   "id": "s01-1A",
   "when": "2026-12-21T13:50:00-05:00",
   "title": "7 things i wish i knew before i started lifting",
@@ -96,6 +144,54 @@
    "sub_format": "photo_dump",
    "hook_variant": "exact_original",
    "cta_style": "silent_app_screen",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1222-f1",
+  "when": "2026-12-22T13:17:00-05:00",
+  "title": "rule #6 holidays count too.",
+  "caption": "rule #6. holidays count too. save this for the days you don't feel like it #lockin #discipline #motivation #gymtok #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r06",
+   "cta_style": "save_midnight",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1222-f1-fb",
+  "when": "2026-12-22T13:37:00-05:00",
+  "title": "rule #6 holidays count too.",
+  "caption": "rule #6. holidays count too. save this for the days you don't feel like it #lockin #discipline #motivation #gymtok #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r06",
+   "cta_style": "save_midnight",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1222-f1-ig",
+  "when": "2026-12-22T13:38:00-05:00",
+  "title": "rule #6 holidays count too.",
+  "caption": "rule #6. holidays count too. save this for the days you don't feel like it #lockin #discipline #motivation #gymtok #winterarc",
+  "sound": null,
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "rule",
+   "hook_variant": "r06",
+   "cta_style": "save_midnight",
    "slot_et": "13:30"
   }
  },
