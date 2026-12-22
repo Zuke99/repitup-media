@@ -188,4 +188,10 @@ async function copyText(id, field) {
   catch { prompt('copy this ' + name + ':', txt); }
 }
 route();
+// phones keep an old copy of this page for a while (GitHub Pages caching): if the live queue has other posts, reload fresh
+fetch('queue.json?ts=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(q => {
+  const live = q.map(x => x.id).sort().join(), here = POSTS.map(x => x.id).sort().join();
+  if (live !== here && sessionStorage.getItem('reloaded') !== live) {  // once per version, so it can never loop
+    sessionStorage.setItem('reloaded', live); location.replace(location.pathname + '?v=' + Date.now() + location.hash); }
+}).catch(() => {});
 </script></body></html>
