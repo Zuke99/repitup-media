@@ -186,5 +186,92 @@
    "cta_style": "silent_app_screen"
   },
   "status": {}
+ },
+ {
+  "id": "1224-1@slideshow-1",
+  "post": "1224-1",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-24T07:57:00-05:00",
+  "caption": "wish somebody told me #2 before i wasted 4 months #gymtips #beginnergym #gymtok #gymadvice #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1224-1/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-1/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-1/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-1/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-1/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-1/06.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ },
+ {
+  "id": "1224-2@slideshow-1",
+  "post": "1224-2",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-24T13:16:00-05:00",
+  "caption": "got big plans for next year ngl #gymtok #lockedin #motivation #dreambig #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1224-2/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-2/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-2/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-2/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-2/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-2/06.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen"
+  },
+  "status": {}
+ },
+ {
+  "id": "1224-3@slideshow-1",
+  "post": "1224-3",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-24T20:19:00-05:00",
+  "caption": "same pose different guy fr #gymprogress #gymtok #gymhumor #gymbro",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1224-3/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-3/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1224-3/03.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip"
+  },
+  "status": {}
  }
 ]
