@@ -96,7 +96,7 @@ function songBox(p, app) {  // the song's link (opens it in TikTok to hear / use
   if (!p.sound) return '';
   return `<div class="cap">🎵 <b>${p.sound.label}</b><br><a href="${p.sound.url}">${app === 'tiktok' ? 'open this sound in TikTok → Use this sound' : 'hear it (TikTok link)'}</a>
     ${p.sound.source_post ? ` · <a href="${p.sound.source_post}">original post</a>` : ''}</div>
-    <button class="wide" onclick="copySong('${p.id}')">📋 copy song name: ${p.sound.search}</button>`;
+    ${app === 'tiktok' ? '' : `<button class="wide" onclick="copySong('${p.id}')">📋 copy song name: ${p.sound.search}</button>`}`;  // TikTok: the link is enough
 }
 async function copySong(id) { const p = POSTS.find(x => x.id === id);
   try { await navigator.clipboard.writeText(p.sound.search); toast('song name copied, paste it in music search'); } catch { prompt('song:', p.sound.search); } }
