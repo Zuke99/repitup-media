@@ -812,5 +812,137 @@
    "cta_style": "text_tip",
    "slot_et": "20:00"
   }
+ },
+ {
+  "id": "1227-1",
+  "when": "2026-12-27T08:03:00-05:00",
+  "title": "for the girls who are planning on joining the gym in january.. but have no idea",
+  "caption": "anybody else starting in january or just me n my anxiety #gymgirl #beginnergym #newyear #gymtok #fyp",
+  "sound": {
+   "label": "original sound \u00b7 glckinthelouie_",
+   "music_id": "7669134591134796575",
+   "url": "https://www.tiktok.com/music/original-sound-7669134591134796575",
+   "source_post": "https://www.tiktok.com/@maddieellisfitnes/video/7719203429742021910",
+   "search": "original sound glckinthelouie_"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "exact_original",
+   "cta_style": "text_tip",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "1227-2",
+  "when": "2026-12-27T13:15:00-05:00",
+  "title": "why be normal??",
+  "caption": "normal was never really working for me #lockedin #gymtok #discipline #motivation #fyp",
+  "sound": {
+   "label": "original sound \u00b7 \ud835\udc04\ud835\udc03\ud835\udc08\ud835\udc13\ud835\udc04\ud835\udc04\u2605",
+   "music_id": "7608290073355832095",
+   "url": "https://www.tiktok.com/music/original-sound-7608290073355832095",
+   "source_post": "https://www.tiktok.com/@gymwithlevin/video/7713593935712554279",
+   "search": "original sound \ud835\udc04\ud835\udc03\ud835\udc08\ud835\udc13\ud835\udc04\ud835\udc04\u2605"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1227-f1-fb",
+  "when": "2026-12-27T13:37:00-05:00",
+  "title": "winter arc incoming.",
+  "caption": "winter arc incoming. #lockin #discipline #winterarc #gymtok #consistency",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "winter_arc",
+   "hook_variant": "w01",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1227-f1-ig",
+  "when": "2026-12-27T13:45:00-05:00",
+  "title": "winter arc incoming.",
+  "caption": "winter arc incoming. #lockin #discipline #winterarc #gymtok #consistency",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "winter_arc",
+   "hook_variant": "w01",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1227-f1",
+  "when": "2026-12-27T13:49:00-05:00",
+  "title": "winter arc incoming.",
+  "caption": "winter arc incoming. #lockin #discipline #winterarc #gymtok #consistency",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "winter_arc",
+   "hook_variant": "w01",
+   "cta_style": "none",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "1227-3",
+  "when": "2026-12-27T19:59:00-05:00",
+  "title": "biggest ive ever been n somehow i still feel small",
+  "caption": "the mirror at home is a hater #gymhumor #gymbro #gymtok #relatable #fyp",
+  "sound": {
+   "label": "original sound \u00b7 xyz",
+   "music_id": "7718287180767218462",
+   "url": "https://www.tiktok.com/music/original-sound-7718287180767218462",
+   "source_post": "https://www.tiktok.com/@took_by_ethan/video/7721378031880752415",
+   "search": "original sound xyz"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip",
+   "slot_et": "20:00"
+  }
  }
 ]
