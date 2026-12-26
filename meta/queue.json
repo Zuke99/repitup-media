@@ -511,5 +511,93 @@
    "cta_style": "text_tip"
   },
   "status": {}
+ },
+ {
+  "id": "1228-1@slideshow-1",
+  "post": "1228-1",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-28T08:03:00-05:00",
+  "caption": "its always track 7 that gets me #gymhumor #gymbro #gymtok #relatable #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1228-1/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-1/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-1/03.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ },
+ {
+  "id": "1228-2@slideshow-1",
+  "post": "1228-2",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-28T13:20:00-05:00",
+  "caption": "argue with me about number 2 in the comments #triceps #armday #gymtips #gymtok #fyp",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1228-2/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/05.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/06.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/07.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-2/08.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "tips_listicle",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip"
+  },
+  "status": {}
+ },
+ {
+  "id": "1228-3@slideshow-1",
+  "post": "1228-3",
+  "account": "slideshow-1",
+  "token_secret": "META_TOKEN_SLIDESHOW_1",
+  "page_id": "1502292062967468",
+  "when": "2026-12-28T20:00:00-05:00",
+  "caption": "phone on dnd for the next 90 min #gym #latenight #gymtok #gymmotivation",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "images": [
+   "https://zuke99.github.io/repitup-media/meta/1228-3/01.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-3/02.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-3/03.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-3/04.jpg",
+   "https://zuke99.github.io/repitup-media/meta/1228-3/05.jpg"
+  ],
+  "format": "slideshow",
+  "ig_handle": "bobgoesgym",
+  "fb_page": "Naisha.Fit",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen"
+  },
+  "status": {}
  }
 ]
