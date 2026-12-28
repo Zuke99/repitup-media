@@ -526,5 +526,269 @@
    "cta_style": "silent_app_screen",
    "slot_et": "20:00"
   }
+ },
+ {
+  "id": "0120-1",
+  "when": "2027-01-20T07:40:00-05:00",
+  "title": "i dont care how long it takes. im just enjoying the moment.",
+  "caption": "week 3 of the year n im not rushing it #gym #gymtok #consistency #gymmotivation #fyp",
+  "sound": {
+   "label": "original sound - ilham \u00b7 ilham",
+   "music_id": "7486351343058193153",
+   "url": "https://www.tiktok.com/music/original-sound-ilham-7486351343058193153",
+   "source_post": "https://www.tiktok.com/@addiurdal22/video/7723033726808001814",
+   "search": "original sound - ilham ilham"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "exact_original",
+   "cta_style": "silent_app_screen",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "0120-f1-fb",
+  "when": "2027-01-20T07:51:00-05:00",
+  "title": "POV: your friends hold you accountable.",
+  "caption": "your friends hold you accountable. send this to the friend who won't let you skip #lockin #discipline #consistency #gymmotivation #mindset",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "pov",
+   "hook_variant": "p02",
+   "cta_style": "send_friend",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "0120-f1",
+  "when": "2027-01-20T08:17:00-05:00",
+  "title": "POV: your friends hold you accountable.",
+  "caption": "your friends hold you accountable. send this to the friend who won't let you skip #lockin #discipline #consistency #gymmotivation #mindset",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "pov",
+   "hook_variant": "p02",
+   "cta_style": "send_friend",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "0120-f1-ig",
+  "when": "2027-01-20T08:17:00-05:00",
+  "title": "POV: your friends hold you accountable.",
+  "caption": "your friends hold you accountable. send this to the friend who won't let you skip #lockin #discipline #consistency #gymmotivation #mindset",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "pov",
+   "hook_variant": "p02",
+   "cta_style": "send_friend",
+   "slot_et": "08:00"
+  }
+ },
+ {
+  "id": "0120-f2-ig",
+  "when": "2027-01-20T13:24:00-05:00",
+  "title": "move in silence let the results talk.",
+  "caption": "move in silence. let the results talk. #lockin #discipline #gym #2027 #selfimprovement",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "lock_in",
+   "hook_variant": "l08",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "0120-f2",
+  "when": "2027-01-20T13:37:00-05:00",
+  "title": "move in silence let the results talk.",
+  "caption": "move in silence. let the results talk. #lockin #discipline #gym #2027 #selfimprovement",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "lock_in",
+   "hook_variant": "l08",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "0120-f2-fb",
+  "when": "2027-01-20T13:39:00-05:00",
+  "title": "move in silence let the results talk.",
+  "caption": "move in silence. let the results talk. #lockin #discipline #gym #2027 #selfimprovement",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "lock_in",
+   "hook_variant": "l08",
+   "cta_style": "squad_beat",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "0120-2",
+  "when": "2027-01-20T13:50:00-05:00",
+  "title": "things i do as a type a gym girl in january",
+  "caption": "slide 5 is not up for debate #typea #gymgirl #january #gymroutine #gymtok",
+  "sound": {
+   "label": "original sound \u00b7 thatsthewrongnote",
+   "music_id": "7678487776458705694",
+   "url": "https://www.tiktok.com/music/original-sound-7678487776458705694",
+   "source_post": "https://www.tiktok.com/@maddieellisfitnes/video/7720375588355083542",
+   "search": "original sound thatsthewrongnote"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "relatable_meme",
+   "hook_variant": "rewrite",
+   "cta_style": "text_tip",
+   "slot_et": "13:30"
+  }
+ },
+ {
+  "id": "0120-f3",
+  "when": "2027-01-20T19:46:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. save this. watch it before every workout #lockin #discipline #mindset #motivation #gym",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "save_midnight",
+   "slot_et": "20:00"
+  }
+ },
+ {
+  "id": "0120-f3-ig",
+  "when": "2027-01-20T19:57:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. save this. watch it before every workout #lockin #discipline #mindset #motivation #gym",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "instagram",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "save_midnight",
+   "slot_et": "20:00"
+  }
+ },
+ {
+  "id": "0120-f3-fb",
+  "when": "2027-01-20T20:06:00-05:00",
+  "title": "note to self motivation fades. habits don't.",
+  "caption": "note to self. motivation fades. habits don't. save this. watch it before every workout #lockin #discipline #mindset #motivation #gym",
+  "sound": {
+   "label": "Lollipop - Remix \u00b7 Patek",
+   "music_id": "7269781326668335106",
+   "url": "https://www.tiktok.com/music/lollipop-remix-7269781326668335106",
+   "source_post": "https://www.tiktok.com/@darkaura.supply/video/7708443363128691990",
+   "search": "Lollipop Remix Patek"
+  },
+  "account": "bob.fit3",
+  "format": "fastcuts",
+  "platform": "facebook",
+  "tags": {
+   "sub_format": "note",
+   "hook_variant": "n03",
+   "cta_style": "save_midnight",
+   "slot_et": "20:00"
+  }
+ },
+ {
+  "id": "0120-3",
+  "when": "2027-01-20T20:14:00-05:00",
+  "title": "started the gym for abs. it accidentally changed my whole life.",
+  "caption": "still waiting on the abs tbh #gym #selfimprovement #gymtok #newyear #motivation",
+  "sound": {
+   "label": "original sound \u00b7 cfcbongzinho",
+   "music_id": "7604196008492288790",
+   "url": "https://www.tiktok.com/music/original-sound-7604196008492288790",
+   "source_post": "https://www.tiktok.com/@addiurdal22/video/7698029424280603926",
+   "search": "original sound cfcbongzinho"
+  },
+  "account": "naisha.fit",
+  "format": "slideshow",
+  "platform": "tiktok",
+  "tags": {
+   "sub_format": "photo_dump",
+   "hook_variant": "rewrite",
+   "cta_style": "silent_app_screen",
+   "slot_et": "20:00"
+  }
  }
 ]
