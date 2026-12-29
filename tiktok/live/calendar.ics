@@ -1,0 +1,342 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//repitup//tiktok-kit//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1224-1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T124200Z
+DTEND:20261229T125200Z
+SUMMARY:post tiktok: 1224-1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1224-f1-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T124200Z
+DTEND:20261229T125200Z
+SUMMARY:post tiktok: 1224-f1-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1224-f1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T124700Z
+DTEND:20261229T125700Z
+SUMMARY:post tiktok: 1224-f1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1224-f1-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T130400Z
+DTEND:20261229T131400Z
+SUMMARY:post tiktok: 1224-f1-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-f1-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-f1-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T182500Z
+DTEND:20261229T183500Z
+SUMMARY:post tiktok: 1225-f1-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-f1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T182600Z
+DTEND:20261229T183600Z
+SUMMARY:post tiktok: 1225-f1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1224-2@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T183200Z
+DTEND:20261229T184200Z
+SUMMARY:post tiktok: 1224-2
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-2
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-f1-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261229T184400Z
+DTEND:20261229T185400Z
+SUMMARY:post tiktok: 1225-f1-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-f1-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1224-3@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T004700Z
+DTEND:20261230T005700Z
+SUMMARY:post tiktok: 1224-3
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1224-3
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1224-3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1226-f1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T005000Z
+DTEND:20261230T010000Z
+SUMMARY:post tiktok: 1226-f1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1226-f1-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T005300Z
+DTEND:20261230T010300Z
+SUMMARY:post tiktok: 1226-f1-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1226-f1-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T010000Z
+DTEND:20261230T011000Z
+SUMMARY:post tiktok: 1226-f1-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1226-f1-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T124100Z
+DTEND:20261230T125100Z
+SUMMARY:post tiktok: 1225-1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1227-f1-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T130700Z
+DTEND:20261230T131700Z
+SUMMARY:post tiktok: 1227-f1-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1227-f1-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T131500Z
+DTEND:20261230T132500Z
+SUMMARY:post tiktok: 1227-f1-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1227-f1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T131900Z
+DTEND:20261230T132900Z
+SUMMARY:post tiktok: 1227-f1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1227-f1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-2@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T182800Z
+DTEND:20261230T183800Z
+SUMMARY:post tiktok: 1225-2
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-2
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f1-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T183000Z
+DTEND:20261230T184000Z
+SUMMARY:post tiktok: 1228-f1-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f1-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T183400Z
+DTEND:20261230T184400Z
+SUMMARY:post tiktok: 1228-f1-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f1@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261230T184900Z
+DTEND:20261230T185900Z
+SUMMARY:post tiktok: 1228-f1
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f2@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261231T005500Z
+DTEND:20261231T010500Z
+SUMMARY:post tiktok: 1228-f2
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f2-ig@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261231T010600Z
+DTEND:20261231T011600Z
+SUMMARY:post tiktok: 1228-f2-ig
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2-ig
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2-ig
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1228-f2-fb@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261231T010700Z
+DTEND:20261231T011700Z
+SUMMARY:post tiktok: 1228-f2-fb
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2-fb
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1228-f2-fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1225-3@repitup-kit
+DTSTAMP:20261229T040105Z
+DTSTART:20261231T011300Z
+DTEND:20261231T012300Z
+SUMMARY:post tiktok: 1225-3
+DESCRIPTION:open https://zuke99.github.io/repitup-media/tiktok/live/#1225-3
+URL:https://zuke99.github.io/repitup-media/tiktok/live/#1225-3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:time to post
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
