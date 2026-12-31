@@ -546,7 +546,16 @@
    "hook_variant": "exact_original",
    "cta_style": "silent_app_screen"
   },
-  "status": {},
+  "status": {
+   "instagram": {
+    "skipped": "3 days, 5:34:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "3 days, 5:34:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  },
   "errors": [
    {
     "platform": "instagram",
@@ -580,7 +589,16 @@
    "hook_variant": "rewrite",
    "cta_style": "text_tip"
   },
-  "status": {}
+  "status": {
+   "instagram": {
+    "skipped": "2 days, 23:23:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "2 days, 23:23:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  }
  },
  {
   "id": "1228-1@slideshow-1",
@@ -607,7 +625,16 @@
    "hook_variant": "rewrite",
    "cta_style": "text_tip"
   },
-  "status": {}
+  "status": {
+   "instagram": {
+    "skipped": "2 days, 11:05:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "2 days, 11:05:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  }
  },
  {
   "id": "1228-2@slideshow-1",
@@ -639,7 +666,16 @@
    "hook_variant": "rewrite",
    "cta_style": "text_tip"
   },
-  "status": {}
+  "status": {
+   "instagram": {
+    "skipped": "2 days, 5:48:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "2 days, 5:48:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  }
  },
  {
   "id": "1228-3@slideshow-1",
@@ -668,7 +704,16 @@
    "hook_variant": "exact_original",
    "cta_style": "silent_app_screen"
   },
-  "status": {}
+  "status": {
+   "instagram": {
+    "skipped": "1 day, 23:08:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "1 day, 23:08:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  }
  },
  {
   "id": "1230-1@slideshow-1",
@@ -700,7 +745,16 @@
    "hook_variant": "rewrite",
    "cta_style": "text_tip"
   },
-  "status": {}
+  "status": {
+   "instagram": {
+    "skipped": "11:17:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   },
+   "facebook": {
+    "skipped": "11:17:54.474193 late",
+    "at": "2026-12-31T00:08:54+00:00"
+   }
+  }
  },
  {
   "id": "1230-2@slideshow-1",
@@ -730,7 +784,14 @@
    "hook_variant": "exact_original",
    "cta_style": "silent_app_screen"
   },
-  "status": {}
+  "status": {},
+  "errors": [
+   {
+    "platform": "instagram",
+    "at": "2026-12-31T00:08:54+00:00",
+    "error": "GET me: 400 API access blocked."
+   }
+  ]
  },
  {
   "id": "1230-3@slideshow-1",
